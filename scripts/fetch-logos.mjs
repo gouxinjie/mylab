@@ -43,6 +43,11 @@ for (const it of items) {
   seen.add(domain);
 
   const file = path.join(outDir, `${domain}.png`);
+  // 已存在且体积正常的图标直接跳过，避免每次全量重下
+  if (existsSync(file) && statSync(file).size > 50) {
+    skip++;
+    continue;
+  }
   const api = `https://www.google.com/s2/favicons?domain=${domain}&sz=128`;
   const res = spawnSync("curl.exe", ["-s", "-L", "--max-time", "25", "-o", file, api], {
     windowsHide: true,
@@ -55,7 +60,7 @@ for (const it of items) {
     fail++;
     continue;
   }
-  const head = readBytes(file).subarray(0, 4);
+  const head = readFileSync(file).subarray(0, 4);
   const isImg =
     head[0] === 0x89 && head[1] === 0x50 || // PNG
     head[0] === 0x00 && head[1] === 0x00 || // ICO
