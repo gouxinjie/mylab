@@ -41,16 +41,25 @@
 
 ## 收录项目
 
-本站当前收录并展示以下 6 个项目：
+本站当前收录并展示以下 15 个项目：
 
 | 项目 | 简述 | 链接 |
 | --- | --- | --- |
+| mylab | 个人技术与项目展示网站 | [仓库](https://github.com/gouxinjie/mylab) · [线上](https://www.gouxinjie.com) |
 | blog | 我的技术博客系统 | [仓库](https://github.com/gouxinjie/gouxinjie.github.io) · [线上](http://blog.gouxinjie.com/) |
-| prompt | 我的提示词案例库平台 | [仓库](https://github.com/gouxinjie/prompt-template-studio) · [线上](http://prompt.gouxinjie.com) |
+| prompt | Image2 图片提示词案例平台 | [仓库](https://github.com/gouxinjie/prompt-template-studio) · [线上](http://prompt.gouxinjie.com) |
+| deepxinjie | 企业级 AI 聊天网站 | [仓库](https://github.com/gouxinjie/deepxinjie) · [线上](http://chat.gouxinjie.com) |
+| xuanji | 融合三维浑天仪星盘的移动端黄历应用 | [仓库](https://github.com/gouxinjie/xuanji-almanac) · [线上](http://xuanji.gouxinjie.com) |
+| weekly | 以周为单位的工作记录工具 | [仓库](https://github.com/gouxinjie/weekly) · [线上](http://weekly.gouxinjie.com) |
+| ai-toolkit-map | AI 工具全景交互地图 | [仓库](https://github.com/gouxinjie/ai-toolkit-map) · [线上](http://aihot.gouxinjie.com) |
 | archive | 我的个人档案管理系统 | [仓库](https://github.com/gouxinjie/archive) · [线上](http://archive.gouxinjie.com) |
+| genshin-map | 基于 CanvasKit 的丝滑原神地图 | [仓库](https://github.com/qiuxiang/ky-genshin-map) · [线上](http://yuanshen.gouxinjie.com) |
 | compress-imgs | 我的个人在线图片压缩工具 | [仓库](https://github.com/gouxinjie/compress-imgs) · [线上](http://compress-imgs.gouxinjie.com) |
 | codeview | 我的个人 GitHub 数据可视化看板 | [仓库](https://github.com/gouxinjie/codeview) · [线上](http://codeview.gouxinjie.com/) |
 | weather-dashboard | 我的天气可视化大屏 | [仓库](https://github.com/gouxinjie/weather-dashboard) · [线上](http://weather.gouxinjie.com) |
+| gouxinjie | GitHub 个人主页介绍页面 | [主页](https://github.com/gouxinjie) |
+| it-project-console | 企业 IT 项目交付与资源统一管理平台（未发布） | [仓库](https://github.com/gouxinjie/it-project-console) |
+| animated-login-react | 交互式动画登录页示例 | [仓库](https://github.com/gouxinjie/animatedLogin-react) · [线上](https://login.gouxinjie.com) |
 
 ## 本地开发
 
