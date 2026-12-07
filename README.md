@@ -41,7 +41,7 @@
 
 ## 收录项目
 
-本站当前收录并展示以下 7 个项目：
+本站当前收录并展示以下 6 个项目：
 
 | 项目 | 简述 | 链接 |
 | --- | --- | --- |
@@ -50,7 +50,6 @@
 | archive | 我的个人档案管理系统 | [仓库](https://github.com/gouxinjie/archive) · [线上](http://archive.gouxinjie.com) |
 | compress-imgs | 我的个人在线图片压缩工具 | [仓库](https://github.com/gouxinjie/compress-imgs) · [线上](http://compress-imgs.gouxinjie.com) |
 | codeview | 我的个人 GitHub 数据可视化看板 | [仓库](https://github.com/gouxinjie/codeview) · [线上](http://codeview.gouxinjie.com/) |
-| flow-calendar | 我的月历生活记录工具（H5） | [仓库](https://github.com/gouxinjie/flow-calendar) · [线上](http://flow-calendar.gouxinjie.com) |
 | weather-dashboard | 我的天气可视化大屏 | [仓库](https://github.com/gouxinjie/weather-dashboard) · [线上](http://weather.gouxinjie.com) |
 
 ## 本地开发

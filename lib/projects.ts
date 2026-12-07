@@ -688,52 +688,6 @@ const rawProjects: Project[] = [
     ]
   },
   {
-    id: 'flow-calendar',
-    title: 'flow-calendar',
-    category: L('应用', 'Application'),
-    tags: ['Next.js', 'React 19', 'Prisma'],
-    featured: false,
-    order: 7,
-    brief: L('月历生活记录工具（H5）', 'Monthly Calendar Life Journal (H5)'),
-    description: L(
-      '一个用来知道"之前做过什么"的记录与回顾工具——不做计划、不设 KPI，只是把已经发生过的生活清晰地留在月历上',
-      'A journaling and review tool to remember what you have done before. No planning, no KPIs; it simply leaves life that has already happened clearly marked on a monthly calendar.'
-    ),
-    repoUrl: 'https://github.com/gouxinjie/flow-calendar',
-    deployPath: '/var/www/flow-calendar/app（数据文件独立于 ../data/ 持久化）',
-    startMode: L(
-      'PM2 fork 单进程守护 → Nginx 反代到 127.0.0.1:3400，GitHub Actions 自动构建 rsync 同步',
-      'PM2 fork single-process guardian -> Nginx reverse proxy to 127.0.0.1:3400; GitHub Actions auto-build and rsync sync.'
-    ),
-    status: '正常运行',
-    remark: L(
-      'GitHub Actions 自动部署，push main 触发 Next.js standalone 构建 → rsync 同步 → PM2 热重载（零停机）',
-      'Automated deployment via GitHub Actions: push to main triggers Next.js standalone build -> rsync sync -> PM2 hot reload (zero downtime).'
-    ),
-    port: 'Next.js 监听 127.0.0.1:3400，Nginx 反代对外 80',
-    url: 'http://flow-calendar.gouxinjie.com',
-    covers: ['/images/project-cover/flow-calendar-v2.png', '/images/project-cover/flow-calendar-1-v2.png', '/images/project-cover/flow-calendar-2-v2.png'],
-    techStackBrief: L(
-      'Next.js、React 19、TypeScript、Prisma、SQLite、Tailwind CSS 4、SCSS',
-      'Next.js, React 19, TypeScript, Prisma, SQLite, Tailwind CSS 4, SCSS'
-    ),
-    techStackDetail: [
-      { category: L('框架', 'Framework'), tech: L('Next.js + React 19 + TypeScript', 'Next.js + React 19 + TypeScript') },
-      { category: L('样式', 'Styling'), tech: L('Tailwind CSS 4 + SCSS，视觉关键词：清透/克制/呼吸感/留白', 'Tailwind CSS 4 + SCSS; visual keywords: airy / restrained / breathing room / whitespace') },
-      { category: L('组件库', 'Component Library'), tech: L('antd-mobile 5 + Radix UI（Switch） + Phosphor Icons', 'antd-mobile 5 + Radix UI (Switch) + Phosphor Icons') },
-      { category: L('状态管理', 'State Management'), tech: L('Zustand 5（跨组件共享）+ useState（局部状态）', 'Zustand 5 (cross-component sharing) + useState (local state)') },
-      { category: L('数据库', 'Database'), tech: L('Prisma 5 + SQLite（可平滑迁移 PostgreSQL）', 'Prisma 5 + SQLite (smooth migration to PostgreSQL)') },
-      { category: L('日期处理', 'Date Handling'), tech: L('dayjs + lunar-typescript（农历/节气）', 'dayjs + lunar-typescript (lunar calendar / solar terms)') },
-      { category: L('客户端缓存', 'Client Cache'), tech: L('IndexedDB（最近访问缓存，非主数据源）', 'IndexedDB (recent-visit cache, not primary source)') },
-      { category: L('代码质量', 'Code Quality'), tech: L('ESLint 9 + eslint-config-next', 'ESLint 9 + eslint-config-next') },
-      { category: L('包管理', 'Package Manager'), tech: L('npm', 'npm') },
-      { category: L('CI/CD', 'CI/CD'), tech: L('GitHub Actions（ECS 自动部署，rsync 同步）', 'GitHub Actions (ECS auto-deploy, rsync sync)') },
-      { category: L('进程守护', 'Process Manager'), tech: L('PM2（fork 单实例，SQLite 不支持多进程写入）', 'PM2 (fork single instance; SQLite does not support multi-process writes)') },
-      { category: L('反向代理', 'Reverse Proxy'), tech: L('Nginx（静态资源缓存 + 安全头 + WebSocket 支持）', 'Nginx (static cache + security headers + WebSocket support)') },
-      { category: L('部署', 'Deployment'), tech: L('阿里云 ECS + Gitee 镜像仓库', 'Alibaba Cloud ECS + Gitee mirror repo') }
-    ]
-  },
-  {
     id: 'weather-dashboard',
     title: 'weather-dashboard',
     category: L('数据可视化', 'Data Visualization'),
