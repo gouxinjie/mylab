@@ -295,6 +295,60 @@ const rawProjects: Project[] = [
     ]
   },
   {
+    id: 'xuanji',
+    title: '玄玑历',
+    category: L('平台', 'Platform'),
+    tags: ['React 19', 'Three.js', 'WebGL'],
+    featured: true,
+    order: 3.3,
+    brief: L('融合三维浑天仪星盘的移动端黄历应用', 'A mobile almanac app with a 3D armillary star chart'),
+    description: L(
+      '一款以中国传统历法为核心、融合三维星盘视觉的移动端黄历应用。首页用可拖拽的 WebGL 浑天仪星盘呈现天体与节气的空间关系，支持左右滑动或拖拽星盘切换日期；提供黄历宜忌与吉神凶煞、二十四节气与七十二候、二十八宿值日星宿详解、按事项检索未来 30/60/90 天吉日的择吉评分，以及四柱八字排盘——从看今日、查节气、识星宿到择吉日、排八字，形成完整闭环。',
+      'A mobile almanac app built around traditional Chinese calendrics with a 3D star-chart visual. The home page renders a draggable WebGL armillary sphere showing how celestial bodies and solar terms relate in space, and dates can be switched by swiping or dragging the dial. It covers daily almanac do/don\'t with auspicious and inauspicious deities, the 24 solar terms with their 72 pentads, daily-duty stars of the 28 lunar mansions, auspicious-day scoring for chosen activities across 30/60/90-day windows, and Four Pillars (BaZi) charting, a full loop from today\'s almanac to term lookup, mansion reading, date selection and birth chart.'
+    ),
+    repoUrl: 'https://github.com/gouxinjie/xuanji-almanac',
+    deployPath: '/var/www/xuanji-almanac/dist',
+    startMode: L(
+      'Vite 构建为纯静态产物，nginx 直接托管 `dist/`（服务器不跑 Node、不放源码），GitHub Actions 构建后 rsync 上传到 ECS 并 reload nginx',
+      'Vite builds a pure static bundle; nginx serves `dist/` directly (no Node process, no source on the server). GitHub Actions builds, rsyncs to ECS, then reloads nginx.'
+    ),
+    status: '正常运行',
+    remark: L(
+      'GitHub Actions 自动部署，push main 触发 `npm ci` → `oxlint` → `tsc -b && vite build` → rsync `dist/` 到 ECS → scp nginx 配置 → `nginx -t && systemctl reload nginx` → curl 校验首页与 `/xiu`；同一时间只允许一次发布',
+      'Automated deployment via GitHub Actions: push to main triggers `npm ci` -> `oxlint` -> `tsc -b && vite build` -> rsync `dist/` to ECS -> scp nginx config -> `nginx -t && systemctl reload nginx` -> curl checks on the home page and `/xiu`; only one deploy runs at a time.'
+    ),
+    port: 'Nginx 监听 80 端口直接托管静态产物（未启用 HTTPS）；本地 dev / preview 固定 3900',
+    url: 'http://xuanji.gouxinjie.com',
+    covers: [
+      // 使用说明同 prompt 条目：换图后重命名文件并同步改这里，避免浏览器/CDN 命中旧缓存
+      '/images/project-cover/xuanji-v1.jpg',
+      '/images/project-cover/xuanji-1-v1.jpg',
+      '/images/project-cover/xuanji-2-v1.jpg',
+      '/images/project-cover/xuanji-3-v1.jpg',
+      '/images/project-cover/xuanji-4-v1.jpg',
+      '/images/project-cover/xuanji-5-v1.jpg',
+    ],
+    techStackBrief: L(
+      'React 19、TypeScript、Vite 8、Three.js、Zustand 5、Tailwind CSS 4',
+      'React 19, TypeScript, Vite 8, Three.js, Zustand 5, Tailwind CSS 4'
+    ),
+    techStackDetail: [
+      { category: L('框架', 'Framework'), tech: L('React 19 + TypeScript', 'React 19 + TypeScript') },
+      { category: L('构建', 'Build'), tech: L('Vite 8（`base: \'./\'`，可直接静态部署）', 'Vite 8 (`base: \'./\'`, deployable as a static site') },
+      { category: L('路由', 'Routing'), tech: L('React Router 7', 'React Router 7') },
+      { category: L('状态管理', 'State Management'), tech: L('Zustand 5', 'Zustand 5') },
+      { category: L('三维渲染', '3D Rendering'), tech: L('Three.js + @react-three/fiber', 'Three.js + @react-three/fiber') },
+      { category: L('动画', 'Animation'), tech: L('Framer Motion', 'Framer Motion') },
+      { category: L('历法计算', 'Calendrics'), tech: L('lunar-javascript（干支、农历、宜忌、神煞、纳音、十神、星宿）', 'lunar-javascript (Ganzhi, lunar date, do/don\'t, deities, Nayin, Ten Gods, lunar mansions)') },
+      { category: L('样式', 'Styling'), tech: L('Tailwind CSS 4', 'Tailwind CSS 4') },
+      { category: L('代码检查', 'Linting'), tech: L('Oxlint', 'Oxlint') },
+      { category: L('CI/CD', 'CI/CD'), tech: L('GitHub Actions（ECS 自动部署）', 'GitHub Actions (ECS auto-deploy)') },
+      { category: L('部署', 'Deployment'), tech: L('阿里云 ECS + nginx 静态托管（80 端口）', 'Alibaba Cloud ECS + nginx static hosting (port 80)') },
+      { category: L('代码托管', 'Code Hosting'), tech: L('GitHub + Gitee', 'GitHub + Gitee') },
+    ]
+  },
+
+  {
     id: 'weekly',
     title: 'weekly',
     category: L('应用', 'Application'),
